@@ -1,6 +1,76 @@
 {
   "episodes": [
     {
+      "id": "20261204-hardfork-ep225",
+      "provider": "hardfork",
+      "title": "Can A.I. Help You Get a Second Date?",
+      "episode_number": 225,
+      "date": "2026-12-04T11:06:54.000Z",
+      "audio_url": "https://tracking.swap.fm/track/4jdbjyyrkqk96egqozqb/nyt.simplecastaudio.com/3e43d072-f8a5-430f-bc8e-4c70aafdf3c7/episodes/1a76ed5c-4d57-46df-8ae2-190a52804946/audio/128/default.mp3?aid=rss_feed&awCollectionId=3e43d072-f8a5-430f-bc8e-4c70aafdf3c7&awEpisodeId=1a76ed5c-4d57-46df-8ae2-190a52804946&feed=l2i9YnTd",
+      "image_url": "https://image.simplecastcdn.com/images/4105a47a-42e5-4ccc-887a-832af7989986/23965394-f5e4-4fdb-b150-639f4910353e/3000x3000/nyt-hf-album-art-3000-2.jpg?aid=rss_feed",
+      "url": "https://www.nytimes.com/column/hard-fork",
+      "duration": "00:58:09",
+      "author": "The New York Times",
+      "summary": "“Perhaps Claude’s first advice should have been, ‘Don’t record these women without telling them that you’re recording them.’”",
+      "description": "<p>Kashmir Hill spent the past few months talking to a man using A.I. in novel ways to help him find love — we sat down with her to find out how it’s working out for him. Then we’re joined by Erin Griffith and Cory Weinberg to break down the week’s tech news: Jensen Huang goes to Washington, the investor letter that caught Silicon Valley’s attention, and Grindr’s big plans for an expensive A.I. tier.</p><p><strong>Guests</strong>:</p><ul><li><a href=\"https://www.nytimes.com/by/kashmir-hill\" rel=\"noopener noreferrer\"><u>Kashmir Hill</u></a>, a technology reporter at The New York Times covering technology and privacy</li><li><a href=\"https://www.nytimes.com/by/erin-griffith\" rel=\"noopener noreferrer\"><u>Erin Griffith</u></a>, a technology reporter at The New York Times</li><li><a href=\"https://www.nytimes.com/by/cory-weinberg\" rel=\"noopener noreferrer\"><u>Cory Weinberg</u></a>, a technology reporter at The New York Times covering A.I. and Anthropic</li></ul><p><strong>Additional Reading</strong>:</p><ul><li><a href=\"https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html\" rel=\"noopener noreferrer\"><u>A.I. Is His Wingman</u></a></li><li><a href=\"https://www.nytimes.com/2026/08/19/podcasts/bridget-todd-ai-chatgpt.html\" rel=\"noopener noreferrer\"><u>I Don’t Trust A.I. But I Told it Everything</u></a></li><li><a href=\"https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html\" rel=\"noopener noreferrer\"><u>A Humbling Moment for Silicon Valley’s Most Powerful Man</u></a>&nbsp;</li><li><a href=\"https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html\" rel=\"noopener noreferrer\"><u>A.I. Hasn’t Cracked Encryption Yet. But It’s Getting Closer.</u></a></li><li><a href=\"https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797\" rel=\"noopener noreferrer\"><u>Aschenbrenner’s Situational Awareness Tells Investors It Lost 65% in Third Quarter</u></a></li><li><a href=\"https://www.transformernews.ai/p/inside-chatgpt-transcripts-city-manager-kingsland-georgia-ai-writting-laws\" rel=\"noopener noreferrer\"><u>“Rewrite this as a new ordinance”: Inside the ChatGPT transcripts of a city manager</u></a></li><li><a href=\"https://www.bbc.com/news/articles/cr1ewlqjn694o\" rel=\"noopener noreferrer\"><u>'We're a capitalist society': Grindr defends $120 a month premium tier</u></a><br>&nbsp;</li></ul><p>We want to hear from you. Email us at hardfork@nytimes.com. Find “Hard Fork” on <a href=\"https://www.youtube.com/hardfork\" rel=\"noopener noreferrer\"><u>YouTube</u></a> and <a href=\"https://www.tiktok.com/@hardfork\" rel=\"noopener noreferrer\"><u>TikTok</u></a>.</p><p><br><br>&nbsp;</p>\n<p><p>Subscribe today at <a href=\"http://nytimes.com/podcasts\">nytimes.com/podcasts</a> or on Apple Podcasts, Spotify and Amazon Music. You can also subscribe via your favorite podcast app here <a href=\"https://www.nytimes.com/activate-access/audio?source=podcatcher\">https://www.nytimes.com/activate-access/audio?source=podcatcher</a>. For more podcasts and narrated articles, download The New York Times app at nytimes.com/app.</p></p><br/> <p>Hosted by Simplecast, an AdsWizz company. See <a href=\"https://pcm.adswizz.com\">pcm.adswizz.com</a> for information about our collection and use of personal data for advertising.</p>"
+    },
+    {
+      "id": "20261204-thedaily-epunknown",
+      "provider": "thedaily",
+      "title": "The Public Interrogation of Jensen Huang",
+      "episode_number": null,
+      "date": "2026-12-04T10:48:51.000Z",
+      "audio_url": "https://tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/a943b539-08ea-4ebb-a59f-21c6e03a09a0/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=a943b539-08ea-4ebb-a59f-21c6e03a09a0&feed=54nAGcIl",
+      "image_url": "https://image.simplecastcdn.com/images/34e5431c-f7f7-4edd-9b5d-0277e197a71b/72b885ed-c7a2-4b1d-9c4f-b94261a21c4a/3000x3000/04thedaily_applespotify_6.jpg?aid=rss_feed",
+      "url": "https://www.nytimes.com/the-daily",
+      "duration": "00:34:23",
+      "author": "The New York Times",
+      "summary": "Huang, the reinstated chief executive of Nvidia, faced about three hours of fierce questioning. Here’s what happened.",
+      "description": "<p>Senators questioned Jensen Huang aggressively on Thursday about his extramarital affairs and about potential national security threats related to his conduct.</p><p>Tripp Mickle, who was in the hearing room, tells us what happened.</p><p>Guest: <a href=\"https://www.nytimes.com/by/tripp-mickle\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Tripp Mickle</strong></a>, a Silicon Valley reporter for The New York Times.</p><p>Background reading:&nbsp;</p><ul><li><a href=\"https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html\" target=\"_blank\" rel=\"noopener noreferrer\">Huang received a public scolding</a> at the Senate hearing.</li><li>These were the <a href=\"https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html\" target=\"_blank\" rel=\"noopener noreferrer\">five most revealing moments</a>.</li></ul><p>Photo: Kenny Holston/The New York Times</p>\n<p><p>For more information on today’s episode, visit <a href=\"http://nytimes.com/thedaily?smid=pc-thedaily\"><strong>nytimes.com/thedaily</strong></a>. Transcripts of each episode will be made available by the next workday. </p><p> </p><p>Subscribe today at <a href=\"http://nytimes.com/podcasts\">nytimes.com/podcasts</a> or on Apple Podcasts, Spotify and Amazon Music. You can also subscribe via your favorite podcast app here <a href=\"https://www.nytimes.com/activate-access/audio?source=podcatcher\">https://www.nytimes.com/activate-access/audio?source=podcatcher</a>. For more podcasts and narrated articles, download The New York Times app at nytimes.com/app.</p></p><br/> <p>Hosted by Simplecast, an AdsWizz company. See <a href=\"https://pcm.adswizz.com\">pcm.adswizz.com</a> for information about our collection and use of personal data for advertising.</p>"
+    },
+    {
+      "id": "20261204-dedag-epunknown",
+      "provider": "dedag",
+      "title": "OPROEP: voor onze correspondent... Ardy Stemerding",
+      "episode_number": null,
+      "date": "2026-12-04T06:00:00.000Z",
+      "audio_url": "https://podcast.npo.nl/file/de-dag/149008/oproep-voor-onze-correspondent-ardy-stemerding.mp3?awCollectionid=feed-123-de-dag&amp;awEpisodeid=feed-123-de-dag_episode-149008-WO_NOS_20376749",
+      "image_url": "https://podcast.npo.nl/data/thumb/de-dag.1400.8585e6e74b55200e4a654eef337073d5.jpg",
+      "url": "https://podcast.npo.nl/file/de-dag/149008/oproep-voor-onze-correspondent-ardy-stemerding.mp3?awCollectionid=feed-123-de-dag&awEpisodeid=feed-123-de-dag_episode-149008-WO_NOS_20376749",
+      "duration": "00:00:33",
+      "author": "",
+      "summary": "Heb je een vraag voor onze correspondent in Brussel, Ardy Stemerding? \n\nStuur die dan (liefst als audiobericht) naar dedag@nos.nl\n\nMogelijk hoor je dan zondag 13 december jezelf, en het antwoord van Ardy terug in onze serie Van onze Correspondent.",
+      "description": "Heb je een vraag voor onze correspondent in Brussel, Ardy Stemerding? \n\nStuur die dan (liefst als audiobericht) naar dedag@nos.nl\n\nMogelijk hoor je dan zondag 13 december jezelf, en het antwoord van Ardy terug in onze serie Van onze Correspondent."
+    },
+    {
+      "id": "20261204-nrcvandaag-epunknown",
+      "provider": "nrcvandaag",
+      "title": "Spreidingswet: hoe gemeenten met handjeklap asielzoekers verdelen",
+      "episode_number": null,
+      "date": "2026-12-04T04:00:00.000Z",
+      "audio_url": "https://rss.art19.com/episodes/c3d801fe-8fad-442e-9f28-f2352d9c8e54.mp3?rss_browser=BAhJIgtTYWZhcmkGOgZFVA%3D%3D--e8daa48e4e049c2293a0ad1663b4a762c475e386",
+      "image_url": "https://content.production.cdn.art19.com/images/bc/d8/e8/8b/bcd8e88b-a4c2-4018-937f-3213342ad09e/d53281e4850abdfb734982c2512c87db5ff67a4cbf8a158145dc7c464e1e6145edb56e68c7d5f052ac57acadb77ec85c15fdae86301c956bc4c41396b9a626ac.jpeg",
+      "url": "",
+      "duration": "00:19:54",
+      "author": "",
+      "summary": "Gemeenten moeten zich houden aan de spreidingswet",
+      "description": "<p>De omstreden spreidingswet moet nu eindelijk zorgen voor voldoende opvang voor asielzoekers. Redacteur Nina Eshuis keek mee bij verschillende gemeenten en zag hoe ook anti-azc-partijen meedoen aan het handjeklap over nieuwe opvanglocaties.</p><p><em>Gast: Nina Eshuis</em></p><p><em>Presentatie: Iddo Havinga</em></p><p><em>Redactie: Jos Hummelen &amp; Fitria Jelyta</em></p><p><em>Montage: Andy Clark</em></p><p><em>Eindredactie: Tessa Colen</em></p><p><em>Coördinatie: Ilse Eshuis</em></p><p><em>Productie: Rhea Stroink</em></p><p><br></p><p><em>Heb je vragen, suggesties of ideeën over onze journalistiek? Mail dan onze redactie via podcast@nrc.nl.&nbsp;</em></p><p><br></p><p>Zie het privacybeleid op <a href=\"https://art19.com/privacy\" rel=\"noopener noreferrer\" target=\"_blank\">https://art19.com/privacy</a> en de privacyverklaring van Californië op <a href=\"https://art19.com/privacy#do-not-sell-my-info\" rel=\"noopener noreferrer\" target=\"_blank\">https://art19.com/privacy#do-not-sell-my-info</a>.</p>"
+    },
+    {
+      "id": "20261204-sansstormcast-ep10204",
+      "provider": "sansstormcast",
+      "title": "Cowrie Honeypot Fingerprints; Countering AI with AI; Linux PMTU DoS; vBulletin RCE (Dec 4th, 2026)",
+      "episode_number": 10204,
+      "date": "2026-12-04T02:30:12.000Z",
+      "audio_url": "https://traffic.libsyn.com/securitypodcast/10204.mp3",
+      "image_url": "https://isc.sans.edu/images/podcast3000.jpg",
+      "url": "https://isc.sans.edu/podcastdetail/10204",
+      "duration": "10:55",
+      "author": "Dr. Johannes B. Ullrich",
+      "summary": "Daily 5 min cyber security news summary. News, patches, vulnerabilities and trends in information and network security. \nCowrie Honeypot Fingerprints; Countering AI with AI; Linux PMTU DoS; vBulletin RCE (Dec 4th, 2026)",
+      "description": "<br/>\nTrevor Renner documents attackers fingerprinting Cowrie SSH honeypots; Cisco Talos uses AI to reconstruct UAT-10147's attack chain from an exposed server; a forged ICMP path-MTU message can deny service on Linux routers; and unauthenticated remote code execution in vBulletin now has a public proof of concept.<br/>\nShell probes exposed a potential honeypot fingerprint<br/>\nSANS.edu intern Trevor Renner describes attackers probing a DShield Cowrie SSH honeypot to determine whether their commands are running in a decoy, including shell arithmetic, process-ID checks, and a file upload followed by a failed permission change. A newer version of Cowrie already answers some of these probes correctly; a semi-interactive honeypot only needs to be good enough, and Cowrie's author continues to release updates.<br/>\n<a href=\"https://isc.sans.edu/diary/%5BGuest%20Diary%5D%20Shell%20probes%20exposed%20a%20potential%20honeypot%20fingerprint/33546\">https://isc.sans.edu/diary/%5BGuest%20Diary%5D%20Shell%20probes%20exposed%20a%20potential%20honeypot%20fingerprint/33546</a><br/>\nCountering AI with AI: Reconstructing UAT-10147 s observed operational attack chain<br/>\nCisco's Talos research team recovered an open directory left behind by UAT-10147, a persistent but not highly sophisticated group whose scanning, including GeoServer and .env requests, matches patterns seen in honeypots. They organized about 15 GB of evidence and over 6,000 files with the help of AI tools; the activity was broad exposure scanning with limited confirmed outcomes.<br/>\n<a href=\"https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/\">https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/</a><br/>\nLinux kernel >= 4.16 IPv4 forwarding: forged ICMP PMTU below min_pmtu is honoured by routers (remote DoS of forwarded DF traffic); GRE silently drops IPv6 below 1280<br/>\nA denial-of-service against Linux routers abuses path MTU (Maximum Transmission Unit) discovery: a spoofed ICMP fragmentation-required message advertising an MTU below 552 bytes is processed even when the packet is only being forwarded, after which the router refuses to send larger packets. Fixes have been posted to the Linux netdev list, and lowering the route minimum PMTU setting can keep the forged messages from being honored; this affects routers, not necessarily endpoints.<br/>\n<a href=\"https://seclists.org/oss-sec/2026/q4/989\">https://seclists.org/oss-sec/2026/q4/989</a><br/>\nUnauthenticated RCE via PHP Insecure Deserialization in vBulletin (CVE-2026-137330)<br/>\nUnauthenticated remote code execution (RCE) in vBulletin, a commercial PHP bulletin board, is a relatively straightforward deserialization vulnerability. It was patched on November 19, about two weeks before this episode, and a complete write-up with proof-of-concept exploits is now public.<br/>\n<a href=\"https://vbulletin2shell.com/\">https://vbulletin2shell.com/</a><br/>\nMy Upcoming Classes<br/>\n<a href=\"https://www.sans.org/profiles/dr-johannes-ullrich\">https://www.sans.org/profiles/dr-johannes-ullrich</a><br/>"
+    },
+    {
       "id": "20261203-maartenvanrossem-ep1206",
       "provider": "maartenvanrossem",
       "title": "Trump kan Nvidia nu niet meer redden",
@@ -163284,7 +163354,7 @@
     }
   ],
   "metadata": {
-    "total_episodes": 11663,
+    "total_episodes": 11668,
     "total_providers": 7
   }
 }
