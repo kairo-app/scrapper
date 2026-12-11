@@ -1,6 +1,90 @@
 {
   "episodes": [
     {
+      "id": "20261211-hardfork-ep226",
+      "provider": "hardfork",
+      "title": "The Chips at the Center of Everything",
+      "episode_number": 226,
+      "date": "2026-12-11T11:00:00.000Z",
+      "audio_url": "https://tracking.swap.fm/track/4jdbjyyrkqk96egqozqb/nyt.simplecastaudio.com/3e43d072-f8a5-430f-bc8e-4c70aafdf3c7/episodes/12767091-2864-498c-903e-155e8e82f38c/audio/128/default.mp3?aid=rss_feed&awCollectionId=3e43d072-f8a5-430f-bc8e-4c70aafdf3c7&awEpisodeId=12767091-2864-498c-903e-155e8e82f38c&feed=l2i9YnTd",
+      "image_url": "https://image.simplecastcdn.com/images/4105a47a-42e5-4ccc-887a-832af7989986/23965394-f5e4-4fdb-b150-639f4910353e/3000x3000/nyt-hf-album-art-3000-2.jpg?aid=rss_feed",
+      "url": "https://www.nytimes.com/column/hard-fork",
+      "duration": "00:52:28",
+      "author": "The New York Times",
+      "summary": "“What exactly is a microchip?”",
+      "description": "<p>What is a chip? Why are they so hard to make? And why did Jensen Huang want so badly to sell Nvidia’s chips to China? This week, we sit down with the Times reporters Tripp Mickle and Erin Griffith and The New Yorker’s Gideon Lewis-Kraus to talk about the latest in the Huang and Nvidia story and then explore the chips that are at the heart of all modern technology.</p><p>&nbsp;</p><p><strong>Guests:</strong></p><ul><li><a href=\"https://www.nytimes.com/by/erin-griffith\" rel=\"noopener noreferrer\"><u>Erin Griffith</u></a>, a technology reporter at The New York Times</li><li><a href=\"https://www.nytimes.com/by/tripp-mickle\" rel=\"noopener noreferrer\"><u>Tripp Mickle</u></a>,&nbsp;a technology reporter at The New York Times</li><li><a href=\"https://www.newyorker.com/contributors/gideon-lewis-kraus\" rel=\"noopener noreferrer\"><u>Gideon Lewis-Kraus</u></a>, a staff writer at The New Yorker</li></ul><p><strong><br>Additional Reading:</strong></p><ul><li><a href=\"https://www.newyorker.com/magazine/2026/10/26/computer-chips-are-the-most-magnificent-things-weve-ever-made\" rel=\"noopener noreferrer\"><u>Computer Chips Are the Most Magnificent Things Humanity Has Ever Made</u></a></li><li><a href=\"https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html\" rel=\"noopener noreferrer\"><u>Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions&nbsp;</u></a></li><li><a href=\"https://www.nytimes.com/2026/12/02/business/economy/jensen-huang-testimony-contradiction.html\" rel=\"noopener noreferrer\"><u>The Most Glaring Contradiction in Jensen Huang’s Interview With Congress</u></a></li><li><a href=\"https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html\" rel=\"noopener noreferrer\"><u>Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling</u></a></li></ul><p>&nbsp;</p><p>We want to hear from you. Email us at hardfork@nytimes.com. Find “Hard Fork” on <a href=\"https://www.youtube.com/hardfork\" rel=\"noopener noreferrer\"><u>YouTube</u></a> and <a href=\"https://www.tiktok.com/@hardfork\" rel=\"noopener noreferrer\"><u>TikTok</u></a>.</p><p><br><br>&nbsp;</p>\n<p><p>Subscribe today at <a href=\"http://nytimes.com/podcasts\">nytimes.com/podcasts</a> or on Apple Podcasts, Spotify and Amazon Music. You can also subscribe via your favorite podcast app here <a href=\"https://www.nytimes.com/activate-access/audio?source=podcatcher\">https://www.nytimes.com/activate-access/audio?source=podcatcher</a>. For more podcasts and narrated articles, download The New York Times app at nytimes.com/app.</p></p><br/> <p>Hosted by Simplecast, an AdsWizz company. See <a href=\"https://pcm.adswizz.com\">pcm.adswizz.com</a> for information about our collection and use of personal data for advertising.</p>"
+    },
+    {
+      "id": "20261211-thedaily-epunknown",
+      "provider": "thedaily",
+      "title": "The Supreme Court Weighs In on Third-Country Deportations",
+      "episode_number": null,
+      "date": "2026-12-11T10:45:00.000Z",
+      "audio_url": "https://tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/240be8d7-88f1-4bb1-8e7d-dd0e5c7dd0f1/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=240be8d7-88f1-4bb1-8e7d-dd0e5c7dd0f1&feed=54nAGcIl",
+      "image_url": "https://image.simplecastcdn.com/images/f2d639a1-37c3-47ac-a417-dcd92c371c0d/4d9d4a1e-0799-4bcc-9839-d6e4edde5eb3/3000x3000/11thedaily_applespotify_1.jpg?aid=rss_feed",
+      "url": "https://www.nytimes.com/the-daily",
+      "duration": "00:28:21",
+      "author": "The New York Times",
+      "summary": "While the justices appeared skeptical regarding the Trump administration’s third-country deportations, they seemed split over how courts could respond.",
+      "description": "<p>This week, after nearly three years of challenges, appeals and emergency orders, the Supreme Court moved closer to issuing a final decision on one of the Trump era’s most disputed immigration policies: deporting people to countries they did not come from.</p><p>Ann Marimow, Supreme Court reporter for The New York Times, breaks down the arguments the justices heard from both sides and explains what made them so surprising</p><p>Guest: <a href=\"https://www.nytimes.com/by/ann-e-marimow\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Ann E. Marimow</strong></a> covers the Supreme Court for The New York Times.</p><p>Background reading: A <a href=\"https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html\" target=\"_blank\" rel=\"noopener noreferrer\">majority of the justices</a> questioned whether migrants were provided enough notice before the government sent them to third countries.</p><p>Photo: Annabelle Gordon/Reuters</p><p>For more information on today’s episode, visit <a href=\"http://nytimes.com/thedaily?smid=pc-thedaily\" rel=\"noopener noreferrer\">nytimes.com/thedaily</a>. Transcripts of each episode will be made available by the next workday.&nbsp;</p>\n<p><p>For more information on today’s episode, visit <a href=\"http://nytimes.com/thedaily?smid=pc-thedaily\"><strong>nytimes.com/thedaily</strong></a>. Transcripts of each episode will be made available by the next workday. </p><p> </p><p>Subscribe today at <a href=\"http://nytimes.com/podcasts\">nytimes.com/podcasts</a> or on Apple Podcasts, Spotify and Amazon Music. You can also subscribe via your favorite podcast app here <a href=\"https://www.nytimes.com/activate-access/audio?source=podcatcher\">https://www.nytimes.com/activate-access/audio?source=podcatcher</a>. For more podcasts and narrated articles, download The New York Times app at nytimes.com/app.</p></p><br/> <p>Hosted by Simplecast, an AdsWizz company. See <a href=\"https://pcm.adswizz.com\">pcm.adswizz.com</a> for information about our collection and use of personal data for advertising.</p>"
+    },
+    {
+      "id": "20261211-nrcvandaag-epunknown",
+      "provider": "nrcvandaag",
+      "title": "Het botoxdilemma: eindeloos injecteren of ouderdom omarmen?",
+      "episode_number": null,
+      "date": "2026-12-11T04:00:00.000Z",
+      "audio_url": "https://rss.art19.com/episodes/8d5723f6-1a36-4e82-a56b-2f7a73d2c62b.mp3?rss_browser=BAhJIgtTYWZhcmkGOgZFVA%3D%3D--e8daa48e4e049c2293a0ad1663b4a762c475e386",
+      "image_url": "https://content.production.cdn.art19.com/images/bc/d8/e8/8b/bcd8e88b-a4c2-4018-937f-3213342ad09e/d53281e4850abdfb734982c2512c87db5ff67a4cbf8a158145dc7c464e1e6145edb56e68c7d5f052ac57acadb77ec85c15fdae86301c956bc4c41396b9a626ac.jpeg",
+      "url": "",
+      "duration": "00:20:30",
+      "author": "",
+      "summary": "Zo normaal is botox geworden",
+      "description": "<p>Rimpels of wallen betekent: botox of fillers. Redacteur Juliette Vasterman zag tien jaar geleden een eerste duidelijke rimpel tussen haar wenkbrauwen. Ze verdiepte zich in de wereld van cosmetische ingrepen. Hoe normaal is botox geworden?&nbsp;</p><p><br></p><p><em>Gast: Juliette Vasterman</em>&nbsp;</p><p><em>Presentatie: Bram Endedijk</em>&nbsp;</p><p><em>Redactie: Nina van Hattum</em>&nbsp;</p><p><em>Montage: Bas van Win</em>&nbsp;</p><p><em>Eindredactie: Ignace Schoot &amp; David Weel</em>&nbsp;</p><p><em>Coördinatie: Ilse Eshuis &amp; Henk Ruigrok van der Werven</em>&nbsp;</p><p><em>Productie: Rhea Stroink</em>&nbsp;</p><p>&nbsp;</p><p>Heb je vragen, suggesties of ideeën over onze journalistiek? Mail dan onze redactie via <a href=\"mailto:podcast@nrc.nl\" rel=\"noopener noreferrer\" target=\"_blank\">podcast@nrc.nl</a>&nbsp;</p><p>Zie het privacybeleid op <a href=\"https://art19.com/privacy\" rel=\"noopener noreferrer\" target=\"_blank\">https://art19.com/privacy</a> en de privacyverklaring van Californië op <a href=\"https://art19.com/privacy#do-not-sell-my-info\" rel=\"noopener noreferrer\" target=\"_blank\">https://art19.com/privacy#do-not-sell-my-info</a>.</p>"
+    },
+    {
+      "id": "20261211-sansstormcast-ep10214",
+      "provider": "sansstormcast",
+      "title": "NemesIIS Update; Microsoft IIS Emergency Patch CVE-2026-105519; Fortinet 0-Day (Dec 11th, 2026)",
+      "episode_number": 10214,
+      "date": "2026-12-11T02:00:03.000Z",
+      "audio_url": "https://traffic.libsyn.com/securitypodcast/10214.mp3",
+      "image_url": "https://isc.sans.edu/images/podcast3000.jpg",
+      "url": "https://isc.sans.edu/podcastdetail/10214",
+      "duration": "6:39",
+      "author": "Dr. Johannes B. Ullrich",
+      "summary": "Daily 5 min cyber security news summary. News, patches, vulnerabilities and trends in information and network security. \nNemesIIS Update; Microsoft IIS Emergency Patch CVE-2026-105519; Fortinet 0-Day (Dec 11th, 2026)",
+      "description": "<br/>\nJohannes reviews what ISC honeypots are seeing from NemesIIS (CVE-2026-142748) exploitation, including a new malware upload, and explains why NemesIIS is an ASP.NET vulnerability rather than an IIS one; he covers Microsoft's out-of-band patch for the newly exploited IIS vulnerability CVE-2026-105519 and Fortinet's patch for the exploited FortiManager and FortiAnalyzer authentication bypass CVE-2026-147577.<br/>\nNemesIIS Update<br/>\nJohannes summarized the exploit attempts against the ISC honeypots in his diary; they are all URL encoded, so a quick URL decode shows what they are doing. As he started recording, he saw a new attack coming into the ISC's \"full-fledged vulnerable honeypot\" that uploaded malware that did not appear to run; he had uploaded it to VirusTotal, which he thinks had only about 10 hits on it, and one of the behavioral items it identified was virtualization evasion. He says anyone not patched should assume compromise and replace their machine keys, because attackers can use them to get back in after patching and the patch does not rotate them. He clarifies that NemesIIS is an ASP.NET vulnerability, not an IIS one, so software that uses ASP.NET and listens on the network is vulnerable even if it does not run under IIS; if ASP.NET is installed, patch.<br/>\n<a href=\"https://isc.sans.edu/diary/NemesIIS%20Update%3A%20What%20are%20our%20honeypots%20seeing%20so%20far%20%28CVE-2026-142748%29/33600\">https://isc.sans.edu/diary/NemesIIS%20Update%3A%20What%20are%20our%20honeypots%20seeing%20so%20far%20%28CVE-2026-142748%29/33600</a><br/>\nIIS Emergency Patch CVE-2026-105519<br/>\nMicrosoft released a new out-of-band (emergency) patch for another already exploited Internet Information Services (IIS) vulnerability, CVE-2026-105519, just a couple of hours before Johannes recorded; the issue doesn't have a name yet and there are not a lot of details about it yet. He says it appears not to be exploitable to its fullest extent in the default configuration, meaning no remote code execution by default, though there may be information leakage or denial of service depending on the configuration. Microsoft rates it Critical and is aware of active exploitation: an unauthenticated attacker could bypass certain application access restrictions, which, depending on the application, could expose sensitive information, cause a denial of service or lead to remote code execution. Johannes urges applying the patch on Friday before the weekend.<br/>\n<a href=\"https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519\">https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519</a><br/>\nFortiManager and FortiAnalyzer Authentication bypass in administrative interface CVE-2026-147577<br/>\nFortinet published an update for a critical vulnerability in FortiManager and FortiAnalyzer, CVE-2026-147577 (CVSS 9.6): an improper authentication flaw in the administrative interface that may let an unauthenticated attacker execute unauthorized code or commands via crafted HTTP or HTTPS requests. It is already being exploited on FortiManager, and Fortinet's PSIRT (Product Security Incident Response Team) advisory lists indicators of compromise: four IP addresses and the added file /tmp/a_auth_keys.bak. Affected versions are 8.0.1 through 8.0.2 and 7.6.8, including the Cloud versions; upgrade to 8.0.3 or 7.6.9 or above, or use a workaround such as local-in policies that restrict administrative access to administrator IP addresses.<br/>\n<a href=\"https://www.fortiguard.com/psirt/FG-IR-26-290\">https://www.fortiguard.com/psirt/FG-IR-26-290</a><br/>\nMy Upcoming Classes<br/>\n<a href=\"https://www.sans.org/profiles/dr-johannes-ullrich\">https://www.sans.org/profiles/dr-johannes-ullrich</a><br/>"
+    },
+    {
+      "id": "20261210-maartenvanrossem-ep1210",
+      "provider": "maartenvanrossem",
+      "title": "Waarom nóg een rechtse partij goed nieuws is",
+      "episode_number": 1210,
+      "date": "2026-12-10T17:16:15.000Z",
+      "audio_url": "https://traffic.megaphone.fm/APO1466615265.mp3",
+      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/5567033/5567033-1796922940735-06374652b4a94.jpg",
+      "url": "https://podcasters.spotify.com/pod/show/maartenvanrossem/episodes/Waarom-ng-een-rechtse-partij-goed-nieuws-is-e3tv85l",
+      "duration": "00:31:02",
+      "author": "Tom Jessen en Maarten van Rossem",
+      "summary": "De rechterflank van de Nederlandse politiek raakt steeds verder versplinterd. En misschien is dat wel precies wat Nederland nodig heeft.⁠Doe een kleine donatie🎧 Meer horen:- College Oorlog Oekraïne🔔 Meer van ons:- Instagram- Website / Nieuwsbrief- Substack - WhatsApp-groep",
+      "description": "<p>De rechterflank van de Nederlandse politiek raakt steeds verder versplinterd. En misschien is dat wel precies wat Nederland nodig heeft.</p><p><a href=\"https://www.maartendepodcast.nl/doneer/\" target=\"_blank\" rel=\"ugc noopener noreferrer\">⁠Doe een kleine donatie</a></p><p>🎧 Meer horen:</p><p>- <a href=\"https://www.maartendepodcast.nl/product/oorlog-oekraine/\" target=\"_blank\" rel=\"ugc noopener noreferrer\">College Oorlog Oekraïne</a></p><p>🔔 Meer van ons:</p><p>- <a href=\"https://www.instagram.com/maartentom/\" target=\"_blank\" rel=\"ugc noopener noreferrer\">Instagram</a></p><p>- <a href=\"https://www.maartendepodcast.nl/\" target=\"_blank\" rel=\"ugc noopener noreferrer\">Website</a> / <a href=\"https://www.maartendepodcast.nl/nieuwsbrief/\" target=\"_blank\" rel=\"ugc noopener noreferrer\">Nieuwsbrief</a></p><p>- <a href=\"https://maartentom.substack.com/\" target=\"_blank\" rel=\"ugc noopener noreferrer\">Substack</a> </p><p>- <a href=\"https://bit.ly/43vMnw4\" target=\"_blank\" rel=\"ugc noopener noreferrer\">WhatsApp-groep</a></p>"
+    },
+    {
+      "id": "20261210-dedag-epunknown",
+      "provider": "dedag",
+      "title": "Qatar, de ultieme bemiddelaar?",
+      "episode_number": null,
+      "date": "2026-12-10T13:02:00.000Z",
+      "audio_url": "https://podcast.npo.nl/file/de-dag/149326/qatar-de-ultieme-bemiddelaar.mp3?awCollectionid=feed-123-de-dag&amp;awEpisodeid=feed-123-de-dag_episode-149326-WO_NOS_20377875",
+      "image_url": "https://podcast.npo.nl/data/thumb/de-dag.1400.8585e6e74b55200e4a654eef337073d5.jpg",
+      "url": "https://podcast.npo.nl/file/de-dag/149326/qatar-de-ultieme-bemiddelaar.mp3?awCollectionid=feed-123-de-dag&awEpisodeid=feed-123-de-dag_episode-149326-WO_NOS_20377875",
+      "duration": "00:22:09",
+      "author": "",
+      "summary": "De koning en de koningin zijn op bezoek in Qatar. Een land waarover je hoort in relatie tot bijna alle grote conflicten van deze tijd. Want Qatar treedt wereldwijd op als bemiddelaar.\n\nWaarom voelt dit piepkleine landje zich zo geroepen tot deze rol? En is Qatar ook de ultieme bemiddelaar? Correspondent Daisy Mohr reisde naar Qatar, sprak er met top-bemiddelaars, experts en studenten diplomatie, de onderhandelaars van de toekomst.\n\nPresentatie en montage: Dieuwke Teertstra\n\nRedactie: Judith van de Hulsbeek\n\nEindredactie: Rosanne Sies",
+      "description": "De koning en de koningin zijn op bezoek in Qatar. Een land waarover je hoort in relatie tot bijna alle grote conflicten van deze tijd. Want Qatar treedt wereldwijd op als bemiddelaar.\n\nWaarom voelt dit piepkleine landje zich zo geroepen tot deze rol? En is Qatar ook de ultieme bemiddelaar? Correspondent Daisy Mohr reisde naar Qatar, sprak er met top-bemiddelaars, experts en studenten diplomatie, de onderhandelaars van de toekomst.\n\nPresentatie en montage: Dieuwke Teertstra\n\nRedactie: Judith van de Hulsbeek\n\nEindredactie: Rosanne Sies"
+    },
+    {
       "id": "20261210-thedaily-epunknown",
       "provider": "thedaily",
       "title": "From Schumer to A.O.C.: The Democrats’ Generational Shift",
@@ -163718,7 +163802,7 @@
     }
   ],
   "metadata": {
-    "total_episodes": 11694,
+    "total_episodes": 11700,
     "total_providers": 7
   }
 }
