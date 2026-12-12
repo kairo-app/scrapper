@@ -1,6 +1,62 @@
 {
   "episodes": [
     {
+      "id": "20261212-thedaily-epunknown",
+      "provider": "thedaily",
+      "title": "Sarah Huckabee Sanders Says MAGA Isn’t Dead",
+      "episode_number": null,
+      "date": "2026-12-12T11:00:00.000Z",
+      "audio_url": "https://tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/56ffdefa-73ec-426c-bd7c-41e39fea212c/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=56ffdefa-73ec-426c-bd7c-41e39fea212c&feed=54nAGcIl",
+      "image_url": "https://image.simplecastcdn.com/images/082bdd7f-2cfd-41ac-b245-e50a79e0e871/d2753963-4682-4980-9c18-6d5394fd37f4/3000x3000/12theinterview_sanders_applespotify.jpg?aid=rss_feed",
+      "url": "https://www.nytimes.com/the-daily",
+      "duration": "00:44:52",
+      "author": "The New York Times",
+      "summary": "The governor of Arkansas and Trump loyalist on what comes next for Republicans.",
+      "description": "<p>The governor of Arkansas and Trump loyalist on what comes next for Republicans.</p><ul><li>Thoughts? Email us at&nbsp;<strong>theinterview@nytimes.com</strong></li><li>Watch our show on YouTube: <a href=\"https://www.youtube.com/@theinterviewpodcast\" rel=\"noopener noreferrer\"><strong>youtube.com/@TheInterviewPodcast</strong></a></li><li>For transcripts and more, visit: <a href=\"https://www.nytimes.com/column/the-interview\" rel=\"noopener noreferrer\"><strong>nytimes.com/theinterview</strong></a></li></ul>\n<p><p>For more information on today’s episode, visit <a href=\"http://nytimes.com/thedaily?smid=pc-thedaily\"><strong>nytimes.com/thedaily</strong></a>. Transcripts of each episode will be made available by the next workday. </p><p> </p><p>Subscribe today at <a href=\"http://nytimes.com/podcasts\">nytimes.com/podcasts</a> or on Apple Podcasts, Spotify and Amazon Music. You can also subscribe via your favorite podcast app here <a href=\"https://www.nytimes.com/activate-access/audio?source=podcatcher\">https://www.nytimes.com/activate-access/audio?source=podcatcher</a>. For more podcasts and narrated articles, download The New York Times app at nytimes.com/app.</p></p><br/> <p>Hosted by Simplecast, an AdsWizz company. See <a href=\"https://pcm.adswizz.com\">pcm.adswizz.com</a> for information about our collection and use of personal data for advertising.</p>"
+    },
+    {
+      "id": "20261212-dedag-epunknown",
+      "provider": "dedag",
+      "title": "Nieuwsuurverhaal: de Russische lobby in de topsport",
+      "episode_number": null,
+      "date": "2026-12-12T05:45:00.000Z",
+      "audio_url": "https://podcast.npo.nl/file/de-dag/149384/nieuwsuurverhaal-de-russische-lobby-in-de-topsport.mp3?awCollectionid=feed-123-de-dag&amp;awEpisodeid=feed-123-de-dag_episode-149384-WO_NOS_20378077",
+      "image_url": "https://podcast.npo.nl/data/thumb/feeditem/149384.1400.43714a5146b2beb6be0cc57a17d353f7.jpg",
+      "url": "https://podcast.npo.nl/file/de-dag/149384/nieuwsuurverhaal-de-russische-lobby-in-de-topsport.mp3?awCollectionid=feed-123-de-dag&awEpisodeid=feed-123-de-dag_episode-149384-WO_NOS_20378077",
+      "duration": "00:23:03",
+      "author": "",
+      "summary": "Ineens zijn ze er weer: Russische sporters die meedoen aan grote internationale wedstrijden, onder eigen vlag én met eigen volkslied. In de EU mag het niet. Maar de vraag is hoe lang nog.\n\nHoe is het Rusland gelukt om terug te keren in de mondiale topsport - terwijl Poetin zijn oorlog in Oekraïne genadeloos voortzet?\n\nNieuwsuur sprak met sporters in Rusland en Oekraïne, en met verschillende mensen uit de sportwereld. Buitenlandredacteur Martijn Smiers vertelt over de succesvolle lobby van de Russen en de problemen die dat oplevert. Zo vreest sportkoepel NOC*NSF voor minder sportevenementen in Europa door de boycot van Rusland.\n\nReageren? Mail dedag@nos.nl\n\nPresentatie en montage: Elisabeth Steinz\n\nRedactie: Judith van de Hulsbeek \n\nEindredactie: Rosanne Sies",
+      "description": "Ineens zijn ze er weer: Russische sporters die meedoen aan grote internationale wedstrijden, onder eigen vlag én met eigen volkslied. In de EU mag het niet. Maar de vraag is hoe lang nog.\n\nHoe is het Rusland gelukt om terug te keren in de mondiale topsport - terwijl Poetin zijn oorlog in Oekraïne genadeloos voortzet?\n\nNieuwsuur sprak met sporters in Rusland en Oekraïne, en met verschillende mensen uit de sportwereld. Buitenlandredacteur Martijn Smiers vertelt over de succesvolle lobby van de Russen en de problemen die dat oplevert. Zo vreest sportkoepel NOC*NSF voor minder sportevenementen in Europa door de boycot van Rusland.\n\nReageren? Mail dedag@nos.nl\n\nPresentatie en montage: Elisabeth Steinz\n\nRedactie: Judith van de Hulsbeek \n\nEindredactie: Rosanne Sies"
+    },
+    {
+      "id": "20261211-maartenvanrossem-ep1211",
+      "provider": "maartenvanrossem",
+      "title": "De les die Poetin niet mag negeren",
+      "episode_number": 1211,
+      "date": "2026-12-11T19:46:15.000Z",
+      "audio_url": "https://traffic.megaphone.fm/APO5970474644.mp3",
+      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/5567033/5567033-1797018331080-1d00f1abce8b88.jpg",
+      "url": "https://podcasters.spotify.com/pod/show/maartenvanrossem/episodes/De-les-die-Poetin-niet-mag-negeren-e3u2318",
+      "duration": "00:29:40",
+      "author": "Tom Jessen en Maarten van Rossem",
+      "summary": "Je kunt als leger blijven vechten, terrein winnen en indrukwekkende overwinningen claimen. Maar wat als de uitkomst eigenlijk al vaststaat en je tegenstander simpelweg meer kan produceren? Een ongemakkelijke les uit de geschiedenis, die vandaag misschien wel relevanter is dan ooit.⁠Doe een kleine donatie🎧 Meer horen:- College Oorlog Oekraïne🔔 Meer van ons:- Instagram- Website / Nieuwsbrief- Substack - WhatsApp-groep",
+      "description": "<p>Je kunt als leger blijven vechten, terrein winnen en indrukwekkende overwinningen claimen. Maar wat als de uitkomst eigenlijk al vaststaat en je tegenstander simpelweg meer kan produceren? Een ongemakkelijke les uit de geschiedenis, die vandaag misschien wel relevanter is dan ooit.</p><p><a href=\"https://www.maartendepodcast.nl/doneer/\" target=\"_blank\" rel=\"ugc noopener noreferrer\">⁠Doe een kleine donatie</a></p><p>🎧 Meer horen:</p><p>- <a href=\"https://www.maartendepodcast.nl/product/oorlog-oekraine/\" target=\"_blank\" rel=\"ugc noopener noreferrer\">College Oorlog Oekraïne</a></p><p>🔔 Meer van ons:</p><p>- <a href=\"https://www.instagram.com/maartentom/\" target=\"_blank\" rel=\"ugc noopener noreferrer\">Instagram</a></p><p>- <a href=\"https://www.maartendepodcast.nl/\" target=\"_blank\" rel=\"ugc noopener noreferrer\">Website</a> / <a href=\"https://www.maartendepodcast.nl/nieuwsbrief/\" target=\"_blank\" rel=\"ugc noopener noreferrer\">Nieuwsbrief</a></p><p>- <a href=\"https://maartentom.substack.com/\" target=\"_blank\" rel=\"ugc noopener noreferrer\">Substack</a> </p><p>- <a href=\"https://bit.ly/43vMnw4\" target=\"_blank\" rel=\"ugc noopener noreferrer\">WhatsApp-groep</a></p>"
+    },
+    {
+      "id": "20261211-dedag-epunknown",
+      "provider": "dedag",
+      "title": "Een kijkje in de Chinese keuken",
+      "episode_number": null,
+      "date": "2026-12-11T14:15:00.000Z",
+      "audio_url": "https://podcast.npo.nl/file/de-dag/149383/een-kijkje-in-de-chinese-keuken.mp3?awCollectionid=feed-123-de-dag&amp;awEpisodeid=feed-123-de-dag_episode-149383-WO_NOS_20378076",
+      "image_url": "https://podcast.npo.nl/data/thumb/de-dag.1400.8585e6e74b55200e4a654eef337073d5.jpg",
+      "url": "https://podcast.npo.nl/file/de-dag/149383/een-kijkje-in-de-chinese-keuken.mp3?awCollectionid=feed-123-de-dag&awEpisodeid=feed-123-de-dag_episode-149383-WO_NOS_20378076",
+      "duration": "00:21:36",
+      "author": "",
+      "summary": "Na de Franse, Mexicaanse, Japanse en Italiaanse keuken vorig jaar kreeg de Chinese keuken deze maand ook een plekje op de Unesco-lijst voor immaterieel erfgoed. Wat betekent die erkenning voor de Chinese keuken?\n\nRong Hua is eigenaar van een Chinees restaurant in Leiden en hoopt dat mensen er nieuwsgierig door worden. Want de Chinese keuken is niet 1 keuken: het zijn er 8. Allemaal met eigen smaken, specialiteiten en bereidingstechnieken.\n\nReageren: Mail naar dedag@nos.nl (mailto:dedag@nos.nl)\n\nPresentatie & montage: Marco Geijtenbeek\n\nRedactie: Ole Chavannes & Judith Kutschenreuter\n\nEindredactie: Rosanne Sies",
+      "description": "Na de Franse, Mexicaanse, Japanse en Italiaanse keuken vorig jaar kreeg de Chinese keuken deze maand ook een plekje op de Unesco-lijst voor immaterieel erfgoed. Wat betekent die erkenning voor de Chinese keuken?\n\nRong Hua is eigenaar van een Chinees restaurant in Leiden en hoopt dat mensen er nieuwsgierig door worden. Want de Chinese keuken is niet 1 keuken: het zijn er 8. Allemaal met eigen smaken, specialiteiten en bereidingstechnieken.\n\nReageren: Mail naar dedag@nos.nl (mailto:dedag@nos.nl)\n\nPresentatie & montage: Marco Geijtenbeek\n\nRedactie: Ole Chavannes & Judith Kutschenreuter\n\nEindredactie: Rosanne Sies"
+    },
+    {
       "id": "20261211-hardfork-ep226",
       "provider": "hardfork",
       "title": "The Chips at the Center of Everything",
@@ -17,7 +73,7 @@
     {
       "id": "20261211-thedaily-epunknown",
       "provider": "thedaily",
-      "title": "The Supreme Court Weighs In on Third-Country Deportations",
+      "title": "A Supreme Court Showdown on Deportations",
       "episode_number": null,
       "date": "2026-12-11T10:45:00.000Z",
       "audio_url": "https://tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/240be8d7-88f1-4bb1-8e7d-dd0e5c7dd0f1/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=240be8d7-88f1-4bb1-8e7d-dd0e5c7dd0f1&feed=54nAGcIl",
@@ -163802,7 +163858,7 @@
     }
   ],
   "metadata": {
-    "total_episodes": 11700,
+    "total_episodes": 11704,
     "total_providers": 7
   }
 }
